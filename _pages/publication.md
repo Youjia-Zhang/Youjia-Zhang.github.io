@@ -10,6 +10,25 @@ You can also find my articles on my [Google Scholar profile](https://scholar.goo
 
 ## 📝 Conferences 
 
+<img style="float: left; margin: 15px 10px 0px 0px; width: 200px; height: auto;" src="/images/papers/GAIN.png">
+
+<div style="overflow: hidden;">
+  <h3 style="margin-top: 0; margin-bottom: 6px;">
+    Not Every Correction Helps: Gain-Guided Continual Test-Time Adaptation
+    <a href="https://aim-skku.github.io/GAIN/" target="_blank" style="font-size: 16px; color: #1a73e8;">[Project page]</a>
+  </h3>
+
+  <p style="line-height: 1.6; font-size: 14px; margin: 0;">
+    <strong>Youjia Zhang</strong>, Huiling Liu*, Soyun Choi, Jaehong Yoon and Sungeun Hong
+    <br>
+    <span style="color: gray;">EMNLP 2026 Findings</span>
+  </p>
+</div>
+
+<br style="clear: both;" />
+
+
+
 <img style="float: left; margin: 15px 10px 0px 0px; width: 200px; height: auto;" src="/images/papers/BRT.png">
 
 <div style="overflow: hidden;">
