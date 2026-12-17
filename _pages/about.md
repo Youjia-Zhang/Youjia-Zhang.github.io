@@ -11,6 +11,7 @@ I am a final-year Ph.D. student at SKKU (Sungkyunkwan University), South Korea, 
 I have had the pleasure of collaborating with [Prof. Jaehong Yoon](https://jaehong31.github.io/), [Prof. Youngeun Kim](https://lotusroot-kim.github.io/research_homepage/), [Prof. Young-Geun Choi](https://sites.google.com/view/ygchoi), and [Prof. Sunwoo Lee](https://sites.google.com/view/sunwoolee/). I am always open to discussing new research ideas and potential collaborations — feel free to [reach out](mailto:zhangyoujia@skku.edu)! For more details about my research and experience, please see my CV.
 
 ## 🔥 News
+- *2026.12*: 🎉🎉 One paper is accepted to ICLR 2027.
 - *2026.08*: 🎉🎉 One paper is accepted to EMNLP 2026 Findings.
 - *2026.02*: 🎉🎉 One paper is accepted to CVPR 2026.
 - *2025.09*: 🎉🎉 One paper is accepted to NeurIPS 2025.
@@ -22,6 +23,12 @@ I have had the pleasure of collaborating with [Prof. Jaehong Yoon](https://jaeho
 - *2022.12*: 🎉🎉 One paper is accepted to ACCV 2022 (Oral). 
 
 ## 📝 Selected Publications
+- ### Not Every Correction Helps: Gain-Guided Continual Test-Time Adaptation
+  <ul style="font-size: 88%; margin-top: 0; margin-bottom: 0;">
+    <li><strong>Youjia Zhang*</strong>, Huiling Liu*, Soyun Choi, Jaehong Yoon, and Sungeun Hong</li>
+    <li><span style="color: #0000CD; font-weight: bold;">ICLR 2027</span>  <a href=" ">[Project page]</a></li>
+  </ul>
+  
 - ### ZOO-Prune: Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models
   <ul style="font-size: 88%; margin-top: 0; margin-bottom: 0;">
     <li>Youngeun Kim*, <strong>Youjia Zhang*</strong>, Huiling Liu, Aecheon Jung, Sunwoo Lee, and Sungeun Hong</li>
