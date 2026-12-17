@@ -21,7 +21,7 @@ You can also find my articles on my [Google Scholar profile](https://scholar.goo
   <p style="line-height: 1.6; font-size: 14px; margin: 0;">
     <strong>Youjia Zhang</strong>, Huiling Liu*, Soyun Choi, Jaehong Yoon and Sungeun Hong
     <br>
-    <span style="color: gray;">EMNLP 2026 Findings</span>
+    <span style="color: gray;">ICLR 2027</span>
   </p>
 </div>
 
